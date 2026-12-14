@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riverside Clinic — Book an Appointment</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Riverside Clinic</h1>
+      <p class="tagline">Schedule your visit online</p>
+    </header>
+
+    <main>
+      <section aria-labelledby="form-heading" class="card">
+        <h2 id="form-heading">Book an appointment</h2>
+
+        <!-- Live region for validation + confirmation messages (a11y) -->
+        <div
+          id="status"
+          class="status"
+          role="status"
+          aria-live="polite"
+          data-testid="status"
+        ></div>
+
+        <form id="booking-form" novalidate>
+          <div class="field">
+            <label for="patient_name">Full name</label>
+            <input
+              id="patient_name"
+              name="patient_name"
+              type="text"
+              autocomplete="name"
+              data-testid="patient-name"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="provider">Provider</label>
+            <select id="provider" name="provider" data-testid="provider" required>
+              <option value="">Select a provider</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" data-testid="date" required />
+          </div>
+
+          <div class="field">
+            <label for="time">Time</label>
+            <input id="time" name="time" type="time" data-testid="time" required />
+          </div>
+
+          <div class="field">
+            <label for="reason">Reason for visit (optional)</label>
+            <textarea
+              id="reason"
+              name="reason"
+              rows="3"
+              data-testid="reason"
+            ></textarea>
+          </div>
+
+          <button type="submit" data-testid="submit">Book appointment</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+node_modules/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Local demo database (recreated on start)
+data/
+
+# Environment
+.env
+
+# OS / editor
+.DS_Store
+*.log
